@@ -1,0 +1,33 @@
+{
+  "name": "student-lifecycle-management-system",
+  "version": "1.0.0",
+  "description": "Comprehensive Student Lifecycle Management System built with React, Tailwind CSS, Node.js, Express, and Supabase",
+  "scripts": {
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "start": "node server/src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.48.0",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^7.5.0",
+    "mongoose": "^9.9.3",
+    "morgan": "^1.10.0",
+    "multer": "^2.2.0"
+  },
+  "keywords": [
+    "student-lifecycle",
+    "college-management",
+    "erp",
+    "react",
+    "tailwind",
+    "express",
+    "supabase"
+  ],
+  "author": "",
+  "license": "MIT"
+}

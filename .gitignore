@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+client/node_modules
+server/node_modules
+
+# Build & Output
+client/dist
+.vercel
+dist
+
+# Environment variables
+.env
+.env.local
+server/.env
+
+# System & Logs
+*.log
+.DS_Store
+Thumbs.db
